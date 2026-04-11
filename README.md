@@ -27,7 +27,9 @@ This is the **OpenClaw Orange Paper** (v1.4.0), a one-stop reference guide cover
 | Language | PDF | Pages |
 |----------|-----|-------|
 | English | [OpenClaw-The-Complete-Guide-v260411.pdf](OpenClaw-The-Complete-Guide-v260411.pdf) | ~80 |
-| Chinese | [OpenClaw橙皮书-从入门到精通-v1.4.0.pdf](OpenClaw橙皮书-从入门到精通-v1.4.0.pdf) | ~80 |
+| Chinese | [OpenClaw-Complete-Guide-zh-v1.4.0.pdf](OpenClaw-Complete-Guide-zh-v1.4.0.pdf) | ~80 |
+
+> 💡 Download the PDF for the best reading experience. GitHub's online preview may not render properly.
 
 ## Screenshots
 

@@ -26,7 +26,9 @@
 
 | 语言 | PDF | 页数 |
 |------|-----|------|
-| 中文 | [OpenClaw橙皮书-从入门到精通-v1.4.0.pdf](OpenClaw橙皮书-从入门到精通-v1.4.0.pdf) | ~80 |
+| 中文 | [OpenClaw-Complete-Guide-zh-v1.4.0.pdf](OpenClaw-Complete-Guide-zh-v1.4.0.pdf) | ~80 |
+
+> 💡 PDF 文件建议下载后阅读，体验更佳。GitHub 在线预览可能无法完整渲染。
 | English | [OpenClaw-The-Complete-Guide-v260411.pdf](OpenClaw-The-Complete-Guide-v260411.pdf) | ~80 |
 
 ## 关于作者
