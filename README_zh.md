@@ -58,3 +58,11 @@
 ---
 
 *在 Claude Code 辅助下编写。2026 年 4 月发布。*
+
+## 📚 在线阅读（WorkBuddy）
+
+本书已同步到 WorkBuddy 资料库：每章一个网页，也可以直接把链接丢给你的 Agent 当上下文。
+
+https://www.workbuddy.cn/space/d/2UiiQIDT8kkh
+
+全部橙皮书入口：https://www.workbuddy.cn/space/d/YcllWXknAUoMk6lFSWdfbI

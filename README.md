@@ -76,6 +76,13 @@ This book is part of the **Orange Paper Series** — a collection of comprehensi
 
 All available on WeChat Reading (Chinese) and as free PDF downloads.
 
+## 📚 Read Online on WorkBuddy
+
+This book is also available on WorkBuddy's knowledge base, one page per chapter — or just drop the link into your agent as context.
+
+https://www.workbuddy.cn/space/d/2UiiQIDT8kkh
+
+All orange books: https://www.workbuddy.cn/space/d/YcllWXknAUoMk6lFSWdfbI
 ## License
 
 The content of this book is provided for educational purposes. OpenClaw is a trademark of the OpenClaw project. All other trademarks belong to their respective owners.
