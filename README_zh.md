@@ -2,6 +2,8 @@
 
 > 最全面的 OpenClaw 参考手册 —— 这个开源 AI Agent 框架在不到 5 个月内从 0 涨到 33 万+ GitHub Stars。
 
+> 📖 **在线网页版阅读（支持目录跳转、章节检索与移动端排版）**：[在 huasheng.ai 免费阅读全书 →](https://www.huasheng.ai/orange-books/openclaw/?utm_source=github&utm_medium=readme&utm_campaign=openclaw-orange-book)
+
 <p align="center">
   <img src="cover.png" alt="OpenClaw 橙皮书封面" width="600">
 </p>

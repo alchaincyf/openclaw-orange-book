@@ -2,6 +2,8 @@
 
 > The most comprehensive reference manual for OpenClaw — the open-source AI Agent framework that went from 0 to 330,000+ GitHub stars in under 5 months.
 
+> 📖 **Read Online (Official Web Edition, Chinese — TOC navigation, chapter search & mobile layout):** [Read free on huasheng.ai →](https://www.huasheng.ai/orange-books/openclaw/?utm_source=github&utm_medium=readme&utm_campaign=openclaw-orange-book)
+
 <p align="center">
   <img src="cover.png" alt="OpenClaw Orange Paper Cover" width="600">
 </p>
