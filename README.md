@@ -92,3 +92,5 @@ The content of this book is provided for educational purposes. OpenClaw is a tra
 ---
 
 *Written with the assistance of Claude Code. Published April 2026.*
+
+**More from Huashu:** [Bird Album](https://birdalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=footer-openclaw-orange-book), an illustration of every bird species · [Sea Album](https://seaalbum.com/en/?utm_source=github&utm_medium=readme&utm_campaign=footer-openclaw-orange-book), sea creatures by color and type · [All projects](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-openclaw-orange-book)
